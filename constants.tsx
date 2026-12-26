@@ -13,9 +13,9 @@ export const PROJECTS: Project[] = [
   },
   {
     id: '2',
-    title: 'Voice Pathology Detection Using Machine Learning',
+    title: 'Voice Pathology Detection',
     description: 'A machine learning project for voice pathology detection using the Saarbruecken Voice Database.',
-    githubUrl: 'https://github.com/hssm-abbd/voice-pathology-detection',
+    githubUrl: 'https://github.com/hssm-abbd/vpd',
     technologies: ['Python', 'TensorFlow', 'Numpy', 'Pandas', 'Librosa', 'Parselmouth']
   },
   {
@@ -35,7 +35,7 @@ export const PROJECTS: Project[] = [
 
 export const PERSONAL_INFO = {
   name: 'ABBAD Hossam',
-  role: 'AI Student & Web Developer',
+  role: 'AI & Software Engineer',
   email: 'abbdmail@gmail.com',
   github: 'https://github.com/hssm-abbd',
 };
